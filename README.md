@@ -1,16 +1,32 @@
-## Hi there 👋
+# 👋 Hi, I'm Darshan  
 
-<!--
-**darshan-et/darshan-et** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **B.E. Electronics & Telecommunication (E&TC) Undergrad**  
+💡 Exploring **Electronics, IoT, Circuits, and Coding**  
+🌱 Currently learning **C, Python, MATLAB (beginner), Git, and GitHub**  
+⚡ Interested in building **Smart Devices & Innovative Projects**  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects & Learning  
+- Smart Waste Segregation (IoT + Sensors)  
+- Electronics Circuits & Digital Electronics Lab Work  
+- Coding Practice (C, Python, MATLAB)  
+
+-----------------------------------------------------------------------------------------------------------------------
+
+## 🛠️ Skills  
+- **Languages**: C, Python (beginner), MATLAB (beginner)  
+- **Electronics**: Circuits, IoT concepts  
+- **Tools**: Git, GitHub, FreeCAD (beginner)  
+
+-----------------------------------------------------------------------------------------------------------------------
+
+## 📫 Connect with Me  
+- GitHub: [github.com/darshan-et](https://github.com/darshan-et)  
+- LinkedIn: www.linkedin.com/in/darshan-puranik-913599334 
+- Email: darshanpuranik3@gmail.com
+
+-----------------------------------------------------------------------------------------------------------------------
+
+⭐️ *“Learning, Building, and Sharing one step at a time.”*
+
